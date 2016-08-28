@@ -9,11 +9,18 @@ https://scrapy.readthedocs.io/en/latest/intro/install.html
 http://www.sqlalchemy.org/download.html
 
 Чтобы запустить проект:
-1. Установите все необходимое, 
-2. Скачайте проект на локальную машину, 
-3. Зайдите в каталог gtudata (там находится файл scrapy.cfg) 
+
+- Установите все необходимое
+ 
+- Скачайте проект на локальную машину
+
+- Зайдите в каталог gtudata (там находится файл scrapy.cfg) 
     и запустите  команды из консоли:
-        scrapy crawl speclist
-        scrapy crawl abiturlist
+        - scrapy crawl speclist
+        - scrapy crawl abiturlist
+
 Результат будет записан в базу данных sqlite: data_scraped
+
+Подробное описание проекта здесь:
+https://habrahabr.ru/post/308660/ 
 
