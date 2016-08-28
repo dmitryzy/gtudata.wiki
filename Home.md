@@ -16,6 +16,7 @@ http://www.sqlalchemy.org/download.html
 
 - Зайдите в каталог gtudata (там находится файл scrapy.cfg) 
     и запустите  команды из консоли:
+
         - scrapy crawl speclist
         - scrapy crawl abiturlist
 
